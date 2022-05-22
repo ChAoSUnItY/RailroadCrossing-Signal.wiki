@@ -2,9 +2,12 @@
 
 ## Overview
 
-Assuming we have a working signal block (interval) looks like below:
+Signal lights take the major part of Railroad Crossing: Signal, once you get through this crashcourse, you'll almost
+learn about most things in this mod.
 
 ## Paired block signals
+
+Assuming we have a working signal block (interval) looks like below:
 
 ![2022-05-23_04 16 49](https://user-images.githubusercontent.com/43753315/169714403-216e06c6-a1d6-4c8e-890e-d55164d33525.png)
 
