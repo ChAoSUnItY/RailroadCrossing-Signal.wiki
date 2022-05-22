@@ -22,7 +22,7 @@ at least 1 minecarts in the signal block (interval), and none of them is either 
 that lighting in this signal mode or stopping in the signal block (interval); for green, it represents there's no
 minecarts in the signal block (interval).
 
-## Example:
+## Example
 ![2022-05-23_04 17 37](https://user-images.githubusercontent.com/43753315/169714640-94be126b-04fc-4e93-a21e-19ed8d6e74a1.png)
 
 We can see that there's a minecart at the right side of signal block (interval), and it's already in the block (interval)
