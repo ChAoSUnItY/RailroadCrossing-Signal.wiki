@@ -29,6 +29,12 @@ We can see that there's a minecart at the right side of signal block (interval),
 (lights are not green), and signal at right side is emitting yellow light, which indicates that the cart is moving left;
 and signal at left side is emitting red light, which indicates that the cart is approaching to the signal on the left.
 
+## Other signal lights
+
+Except red, yellow and green, there are blink red and blink yellow, which aren't really considered to be a signal light in
+a working singal block (interval). Blink red indicates no signal is paired with, and blink yellow indicates the signal is 
+in either tuning or surveying session.
+
 ## Note
 
 In 0.1.0, the algorithm used to indicates which signal the cart is approaching is quite broken: when the cart passes the 
